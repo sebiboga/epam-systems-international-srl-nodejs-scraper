@@ -59,6 +59,24 @@ describe('scraper/api.js', () => {
       expect(result.docs).toEqual([]);
     });
 
+    it('should treat API 404 "no jobs" as an empty result', async () => {
+      mockFetch.mockResolvedValue(makeErrorResponse(
+        404,
+        '{"error":"No jobs for CIF 33159615","code":404}'
+      ));
+
+      const result = await solr.querySOLR('33159615');
+
+      expect(result.numFound).toBe(0);
+      expect(result.docs).toEqual([]);
+    });
+
+    it('should still throw on unrelated 404', async () => {
+      mockFetch.mockResolvedValue(makeErrorResponse(404, 'Not Found'));
+
+      await expect(solr.querySOLR('39176747')).rejects.toThrow('API jobs query error: 404');
+    });
+
     it('should throw on HTTP error', async () => {
       mockFetch.mockResolvedValue(makeErrorResponse(500, 'Internal Server Error'));
 
