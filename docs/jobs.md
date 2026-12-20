@@ -10,19 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, BLD IANCU DE HUNEDOARA, NR.48, ET.9 |
 | Website | [https://www.epam.com](https://www.epam.com) |
 | Careers | [https://careers.epam.com](https://careers.epam.com) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-12-20 |
 
 ## Current Job Listings (100)
 
-_Generated: 2026-11-28T14:55:45.749Z_
-
-### Senior Full Stack ABAP/UI5 Developer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-full-stack-abap-ui5-developer-blt0362ababb3b04a7c_en](https://careers.epam.com/en/vacancy/senior-full-stack-abap-ui5-developer-blt0362ababb3b04a7c_en)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** sap sapui5, abap, sapui5, sap crm technical, node.js
-- **Status:** scraped
+_Generated: 2026-12-20T16:17:35.252Z_
 
 ### Senior/Lead SAP MM Consultant
 
@@ -40,12 +32,12 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** sap basis and devops, sap basis, sap hana db, sap maxdb, ibm db2
 - **Status:** scraped
 
-### Senior AI Engineer
+### Lead Salesforce Consultant
 
-- **URL:** [https://careers.epam.com/en/vacancy/senior-ai-engineer-blt16mne4xh3n6m96xd_en](https://careers.epam.com/en/vacancy/senior-ai-engineer-blt16mne4xh3n6m96xd_en)
-- **Work Mode:** hybrid
+- **URL:** [https://careers.epam.com/en/vacancy/lead-salesforce-consultant-blt0h6j4j21fhtuvo4g_en](https://careers.epam.com/en/vacancy/lead-salesforce-consultant-blt0h6j4j21fhtuvo4g_en)
+- **Work Mode:** remote
 - **Location:** România
-- **Tags:** ai solution engineering
+- **Tags:** salesforce
 - **Status:** scraped
 
 ### Data Technology Consultant
@@ -62,6 +54,14 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Work Mode:** remote
 - **Location:** România
 - **Tags:** data solution architecture, solution architecture, cloud
+- **Status:** scraped
+
+### Cloud Architect
+
+- **URL:** [https://careers.epam.com/en/vacancy/cloud-architect-blt1t0ijlhjp2bf5spj_en](https://careers.epam.com/en/vacancy/cloud-architect-blt1t0ijlhjp2bf5spj_en)
+- **Work Mode:** on-site
+- **Location:** Bucharest
+- **Tags:** solution architecture, architecture design, architecture governance, google cloud platform, resilience patterns, solution architecture best practices, gcp hybrid and multi-cloud, google distributed cloud
 - **Status:** scraped
 
 ### Senior Data Delivery Manager (Engagement Lead)
@@ -96,12 +96,28 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** sap ewm, sap cloud platform
 - **Status:** scraped
 
+### Senior AI Engineer
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-ai-engineer-blt2mvi45xd26q41zzw_en](https://careers.epam.com/en/vacancy/senior-ai-engineer-blt2mvi45xd26q41zzw_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** python.ai, cloud native development, fastapi, generative ai fundamentals, large language models (llm), pydantic, python, aml/kyc, api gateways, google cloud bigquery, google cloud run, google cloud storage, google vertex ai, oauth2
+- **Status:** scraped
+
 ### Data Governance Consultant - Informatica Cloud
 
 - **URL:** [https://careers.epam.com/en/vacancy/data-governance-consultant-informatica-cloud-blt2x95tt0noii1lifb_en](https://careers.epam.com/en/vacancy/data-governance-consultant-informatica-cloud-blt2x95tt0noii1lifb_en)
 - **Work Mode:** remote
 - **Location:** România
 - **Tags:** business analytics consulting
+- **Status:** scraped
+
+### Lead Software Engineer - Java / AI-Native Engineering
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-software-engineer-java-ai-native-engineering-blt37qvomdc4bckdm0g_en](https://careers.epam.com/en/vacancy/lead-software-engineer-java-ai-native-engineering-blt37qvomdc4bckdm0g_en)
+- **Work Mode:** remote
+- **Location:** Bucharest, Iasi
+- **Tags:** ai native engineering, ai sdlc harness, java
 - **Status:** scraped
 
 ### Data & AI Governance Consultant
@@ -112,12 +128,12 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** business analytics consulting
 - **Status:** scraped
 
-### Senior DevSecOps Engineer - Security Automation
+### Solution Architect - AI-Native Engineering
 
-- **URL:** [https://careers.epam.com/en/vacancy/senior-devsecops-engineer-security-automation-blt44btrwhbzonyb9rq_en](https://careers.epam.com/en/vacancy/senior-devsecops-engineer-security-automation-blt44btrwhbzonyb9rq_en)
+- **URL:** [https://careers.epam.com/en/vacancy/solution-architect-ai-native-engineering-blt45ntr2yuvw0t5n5h_en](https://careers.epam.com/en/vacancy/solution-architect-ai-native-engineering-blt45ntr2yuvw0t5n5h_en)
 - **Work Mode:** remote
-- **Location:** România
-- **Tags:** security.engineering, ci/cd, kpi analysis, poc ideation & facilitation, sast (static application security testing), security
+- **Location:** Iasi
+- **Tags:** ai solution engineering, ai sdlc harness, aws bedrock
 - **Status:** scraped
 
 ### Senior SAP HANA Developer
@@ -126,14 +142,6 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** sap hana platform, sap hana cloud, sapui5
-- **Status:** scraped
-
-### Network Security Operations Engineer
-
-- **URL:** [https://careers.epam.com/en/vacancy/network-security-operations-engineer-blt4cqm77w8oz9r5qpz_en](https://careers.epam.com/en/vacancy/network-security-operations-engineer-blt4cqm77w8oz9r5qpz_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** security.operations, network security
 - **Status:** scraped
 
 ### Cloud Architect
@@ -152,6 +160,14 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** sap mdm/mdg
 - **Status:** scraped
 
+### Senior Business Analyst
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-business-analyst-blt59dwzo2ozles4qai_en](https://careers.epam.com/en/vacancy/senior-business-analyst-blt59dwzo2ozles4qai_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** business analysis, apis and integration, requirements analysis, requirements lifecycle management, stakeholder management, system analysis, atlassian confluence, atlassian jira, banking operations, release documentation, uat conducting
+- **Status:** scraped
+
 ### Dynamics 365 CE Lead Software Engineer with Copilot
 
 - **URL:** [https://careers.epam.com/en/vacancy/dynamics-365-ce-lead-software-engineer-with-copilot-blt59pdgnpo9dym7pz8_en](https://careers.epam.com/en/vacancy/dynamics-365-ce-lead-software-engineer-with-copilot-blt59pdgnpo9dym7pz8_en)
@@ -168,28 +184,12 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** solution architecture
 - **Status:** scraped
 
-### Senior AI Engineer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-ai-engineer-blt5yafoc2bw3eyjpch_en](https://careers.epam.com/en/vacancy/senior-ai-engineer-blt5yafoc2bw3eyjpch_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** ai solution engineering, databricks, machine learning, microsoft azure
-- **Status:** scraped
-
 ### Lead SAP FICO Consultant
 
 - **URL:** [https://careers.epam.com/en/vacancy/lead-sap-fico-consultant-blt6604cb4132cc6e3a_en](https://careers.epam.com/en/vacancy/lead-sap-fico-consultant-blt6604cb4132cc6e3a_en)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** sap fico
-- **Status:** scraped
-
-### Lead SAP CAP Developer with Java
-
-- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-cap-developer-with-java-blt6cfvsbe5l2jv6chj_en](https://careers.epam.com/en/vacancy/lead-sap-cap-developer-with-java-blt6cfvsbe5l2jv6chj_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap cap based java, sap fiori elements, spring boot, team management
 - **Status:** scraped
 
 ### SAP MM/SD Consulting Team Lead
@@ -216,14 +216,6 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** sap abap
 - **Status:** scraped
 
-### SAP SAC (Planning) Consultant
-
-- **URL:** [https://careers.epam.com/en/vacancy/sap-sac-planning-consultant-blt776oobomejgivd17_en](https://careers.epam.com/en/vacancy/sap-sac-planning-consultant-blt776oobomejgivd17_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap analytics cloud, data modeling, sac planning, sap s/4hana for central finance, sap datasphere
-- **Status:** scraped
-
 ### Presales Solution Consultant – Data and AI
 
 - **URL:** [https://careers.epam.com/en/vacancy/presales-solution-consultant-data-and-ai-blt792827nrlotetup2_en](https://careers.epam.com/en/vacancy/presales-solution-consultant-data-and-ai-blt792827nrlotetup2_en)
@@ -248,28 +240,12 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** ai solution engineering
 - **Status:** scraped
 
-### Senior Software Engineer - Google Cloud Platform
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-software-engineer-google-cloud-platform-blt7lmfs2u4m3ifhje1_en](https://careers.epam.com/en/vacancy/senior-software-engineer-google-cloud-platform-blt7lmfs2u4m3ifhje1_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** data software engineering, financial services, gcp security and identity, github actions, google cloud bigquery, python, terraform, apache airflow, apache beam, data vault 2.0, java
-- **Status:** scraped
-
 ### Senior SAP CAP/BTP Developer
 
 - **URL:** [https://careers.epam.com/en/vacancy/senior-sap-cap-btp-developer-blt7pputxi7g7pb71gh_en](https://careers.epam.com/en/vacancy/senior-sap-cap-btp-developer-blt7pputxi7g7pb71gh_en)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** sap cap based node.js, sap fiori, sapui5
-- **Status:** scraped
-
-### Lead Power BI Engineer
-
-- **URL:** [https://careers.epam.com/en/vacancy/lead-power-bi-engineer-blt7s29f436u2d8qdao_en](https://careers.epam.com/en/vacancy/lead-power-bi-engineer-blt7s29f436u2d8qdao_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** data analytics and visualization, microsoft power bi
 - **Status:** scraped
 
 ### Senior/Lead SAP Logistics VIM Consultant with Coupa expertise
@@ -280,36 +256,20 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** sap logistics (scm), sap vim, coupa - procurement
 - **Status:** scraped
 
-### Applied AI Product Manager (Forward Deployed)
-
-- **URL:** [https://careers.epam.com/en/vacancy/applied-ai-product-manager-forward-deployed-blt923qktb6pvhyusyw_en](https://careers.epam.com/en/vacancy/applied-ai-product-manager-forward-deployed-blt923qktb6pvhyusyw_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** product management
-- **Status:** scraped
-
-### Senior SAP CAP Java Developer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-cap-java-developer-blt936s1rwnypmnxcno_en](https://careers.epam.com/en/vacancy/senior-sap-cap-java-developer-blt936s1rwnypmnxcno_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap cap based java, java
-- **Status:** scraped
-
-### Senior Data Engineer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-data-engineer-blt93m37yo33dt2hf6l_en](https://careers.epam.com/en/vacancy/senior-data-engineer-blt93m37yo33dt2hf6l_en)
-- **Work Mode:** remote
-- **Location:** Bucharest
-- **Tags:** data software engineering, apache spark, cloud, data warehouse development, python, python data pipelines in cloud, sql, google cloud bigquery, google cloud platform
-- **Status:** scraped
-
 ### Microsoft Dynamics 365 / Power Platform Lead Developer
 
 - **URL:** [https://careers.epam.com/en/vacancy/microsoft-dynamics-365-power-platform-lead-developer-blt93myxj4y6krbvf6r_en](https://careers.epam.com/en/vacancy/microsoft-dynamics-365-power-platform-lead-developer-blt93myxj4y6krbvf6r_en)
 - **Work Mode:** remote
 - **Location:** România
 - **Tags:** microsoft dynamics 365 crm
+- **Status:** scraped
+
+### Senior Full Stack .NET Developer
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-full-stack-net-developer-blt958eiaz09cjlolqy_en](https://careers.epam.com/en/vacancy/senior-full-stack-net-developer-blt958eiaz09cjlolqy_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** .net, .net api development & integration, .net web development, angular, c\#, microsoft azure, sql, agile, azure devops, bizagi, business process management (bpm), insurance
 - **Status:** scraped
 
 ### Senior Product Manager - Data & AI in Clinical Trials
@@ -344,12 +304,28 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** business analysis, finance transformation, sap hana platform
 - **Status:** scraped
 
+### Salesforce CRMA Lead Consultant
+
+- **URL:** [https://careers.epam.com/en/vacancy/salesforce-crma-lead-consultant-bltb5jsbdddp320rt6x_en](https://careers.epam.com/en/vacancy/salesforce-crma-lead-consultant-bltb5jsbdddp320rt6x_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** salesforce, soql, salesforce analytics cloud, salesforce tableau
+- **Status:** scraped
+
 ### Salesforce Delivery Manager
 
 - **URL:** [https://careers.epam.com/en/vacancy/salesforce-delivery-manager-bltbmk7i58ip5ohrb0v_en](https://careers.epam.com/en/vacancy/salesforce-delivery-manager-bltbmk7i58ip5ohrb0v_en)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** delivery management, salesforce
+- **Status:** scraped
+
+### Senior Talent Acquisition Specialist
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-talent-acquisition-specialist-bltbr7y5eyk5gngd058_en](https://careers.epam.com/en/vacancy/senior-talent-acquisition-specialist-bltbr7y5eyk5gngd058_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** talent acquisition
 - **Status:** scraped
 
 ### Lead SAP Consultant
@@ -400,6 +376,14 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** enterprise architecture, b2b commerce, enterprise architecture frameworks, enterprise architecture tools, enterprise transformation strategy, order management systems, roadmap, crm, solution architecture, supply chain management, supply chain platforms
 - **Status:** scraped
 
+### Lead Full Stack .NET Developer
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-full-stack-net-developer-bltd5yia9t3h5381y3b_en](https://careers.epam.com/en/vacancy/lead-full-stack-net-developer-bltd5yia9t3h5381y3b_en)
+- **Work Mode:** remote
+- **Location:** Bucharest
+- **Tags:** .net, .net api development & integration, .net web development, angular, c\#, microsoft azure, sql, agile, azure devops, bizagi, business process management (bpm), insurance
+- **Status:** scraped
+
 ### Forward Deployed Engineer (Chief Role)
 
 - **URL:** [https://careers.epam.com/en/vacancy/forward-deployed-engineer-chief-role-bltduxf022ag9s03k2a_en](https://careers.epam.com/en/vacancy/forward-deployed-engineer-chief-role-bltduxf022ag9s03k2a_en)
@@ -422,6 +406,14 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Work Mode:** remote
 - **Location:** România
 - **Tags:** data software engineering, azure databricks
+- **Status:** scraped
+
+### Senior C++ Developer
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-c-developer-blte8drdp3njugsku0i_en](https://careers.epam.com/en/vacancy/senior-c-developer-blte8drdp3njugsku0i_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** c++, c++ stl containers, iterators, algorithms, containerization, gen ai application development, linux, microsoft azure, azure blob storage, azure event hubs, azure functions, generative ai fundamentals, github copilot
 - **Status:** scraped
 
 ### Senior SAP SuccessFactors Consultant
@@ -480,22 +472,6 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** sap cap based java, java
 - **Status:** scraped
 
-### Senior Data Engineer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-data-engineer-bltgoacwxid7ps7q44n_en](https://careers.epam.com/en/vacancy/senior-data-engineer-bltgoacwxid7ps7q44n_en)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** data integration, amazon web services, ci/cd, python for data integration, sql, snowflake, apache airflow, apache kafka, data transformation concepts, databricks, microsoft azure, oracle rdbms, terraform
-- **Status:** scraped
-
-### Senior SAP CAP Java Developer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-cap-java-developer-blth0d4ahlpixji079a_en](https://careers.epam.com/en/vacancy/senior-sap-cap-java-developer-blth0d4ahlpixji079a_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap cap based java, sap fiori elements, spring boot
-- **Status:** scraped
-
 ### SAP S/4HANA Public Cloud Solution Architect
 
 - **URL:** [https://careers.epam.com/en/vacancy/sap-s-4hana-public-cloud-solution-architect-blthehfjhc7833ryl08_en](https://careers.epam.com/en/vacancy/sap-s-4hana-public-cloud-solution-architect-blthehfjhc7833ryl08_en)
@@ -504,12 +480,12 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** solution architecture
 - **Status:** scraped
 
-### Lead SAP S/4HANA Consultant: SD, Variant Configuration and B2B EDI
+### Senior Backend Kotlin Developer
 
-- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-s-4hana-consultant-sd-variant-configuration-and-b2b-edi-bltiv5y4giwm68bv1g7_en](https://careers.epam.com/en/vacancy/lead-sap-s-4hana-consultant-sd-variant-configuration-and-b2b-edi-bltiv5y4giwm68bv1g7_en)
-- **Work Mode:** remote
+- **URL:** [https://careers.epam.com/en/vacancy/senior-backend-kotlin-developer-bltiu9jhaafzb48yo2d_en](https://careers.epam.com/en/vacancy/senior-backend-kotlin-developer-bltiu9jhaafzb48yo2d_en)
+- **Work Mode:** hybrid
 - **Location:** România
-- **Tags:** sap logistics (scm), sap c/4hana
+- **Tags:** kotlin, docker, java, kafka connect, kubernetes, microsoft azure, reactjs
 - **Status:** scraped
 
 ### Principal/Director, Data Analytics Consulting for Financial Services
@@ -544,20 +520,12 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** product management, apis and integration, stakeholder management
 - **Status:** scraped
 
-### Senior Business Analyst - Data Ingestion
+### SAP HANA Cloud Migration Architect & Consultant
 
-- **URL:** [https://careers.epam.com/en/vacancy/senior-business-analyst-data-ingestion-bltknyhmn4bfat4yz2j_en](https://careers.epam.com/en/vacancy/senior-business-analyst-data-ingestion-bltknyhmn4bfat4yz2j_en)
+- **URL:** [https://careers.epam.com/en/vacancy/sap-hana-cloud-migration-architect-consultant-bltkpgwsgjvyep6ummh_en](https://careers.epam.com/en/vacancy/sap-hana-cloud-migration-architect-consultant-bltkpgwsgjvyep6ummh_en)
 - **Work Mode:** remote
 - **Location:** România
-- **Tags:** business analysis, google cloud platform, data model, data modeling, data modeling concepts, data modeling fundamentals, data vault 2.0
-- **Status:** scraped
-
-### Senior SAP S/4HANA Consultant: SD, Variant Configuration and B2B EDI
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-s-4hana-consultant-sd-variant-configuration-and-b2b-edi-bltkqeofdgqx2ilxs3b_en](https://careers.epam.com/en/vacancy/senior-sap-s-4hana-consultant-sd-variant-configuration-and-b2b-edi-bltkqeofdgqx2ilxs3b_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap logistics (scm), sap c/4hana
+- **Tags:** enterprise architecture, enterprise architecture tools, sap hana cloud, sql databases, aws aurora, postgresql
 - **Status:** scraped
 
 ### Lead DevOps Engineer
@@ -574,14 +542,6 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Work Mode:** remote
 - **Location:** România
 - **Tags:** salesforce sales cloud
-- **Status:** scraped
-
-### Lead AI Solutions Engineer with Python
-
-- **URL:** [https://careers.epam.com/en/vacancy/lead-ai-solutions-engineer-with-python-bltl17b0g53xfk0ldu8_en](https://careers.epam.com/en/vacancy/lead-ai-solutions-engineer-with-python-bltl17b0g53xfk0ldu8_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** ai solution engineering
 - **Status:** scraped
 
 ### Salesforce Business Analyst / Business Solution Architect
@@ -624,6 +584,14 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** solution architecture, amazon web services
 - **Status:** scraped
 
+### Senior Automation Tester in .NET
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-automation-tester-in-net-bltnxfjl5vlnzdq0qba_en](https://careers.epam.com/en/vacancy/senior-automation-tester-in-net-bltnxfjl5vlnzdq0qba_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** automated testing in .net, database testing, gui testing, playwright, test automation frameworks, test design techniques, test plan development, azure devops, ci/cd, insurance, sql, web service / api testing
+- **Status:** scraped
+
 ### Senior SAP IBP Consultant
 
 - **URL:** [https://careers.epam.com/en/vacancy/senior-sap-ibp-consultant-bltnzlcqttgututpu9r_en](https://careers.epam.com/en/vacancy/senior-sap-ibp-consultant-bltnzlcqttgututpu9r_en)
@@ -638,6 +606,14 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** project management, erp implementation
+- **Status:** scraped
+
+### Senior PMO Manager
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-pmo-manager-blto37vr4koi94ni5gs_en](https://careers.epam.com/en/vacancy/senior-pmo-manager-blto37vr4koi94ni5gs_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** business consulting
 - **Status:** scraped
 
 ### Lead Salesforce CRMA Consultant
@@ -664,28 +640,12 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** delivery management.ai
 - **Status:** scraped
 
-### Senior Automation Tester in JavaScript
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-automation-tester-in-javascript-bltq74nprj5upbdlxqj_en](https://careers.epam.com/en/vacancy/senior-automation-tester-in-javascript-bltq74nprj5upbdlxqj_en)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** automated testing in js, bdd frameworks, ci/cd, cypress, java, sql, web service / api testing, docker, kubernetes
-- **Status:** scraped
-
 ### Senior Java Full-Stack Developer (Kotlin)
 
 - **URL:** [https://careers.epam.com/en/vacancy/senior-java-full-stack-developer-kotlin-bltq7vx9wwaye8sc0se_en](https://careers.epam.com/en/vacancy/senior-java-full-stack-developer-kotlin-bltq7vx9wwaye8sc0se_en)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** kotlin, docker, java, kubernetes, microsoft azure, reactjs
-- **Status:** scraped
-
-### MM Consultant (SAP Retail)
-
-- **URL:** [https://careers.epam.com/en/vacancy/mm-consultant-sap-retail-bltqcu964poij192zoz_en](https://careers.epam.com/en/vacancy/mm-consultant-sap-retail-bltqcu964poij192zoz_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap logistics (scm), sap material management (mm) module, sap retail
 - **Status:** scraped
 
 ### Senior Java Backend Engineer
@@ -704,28 +664,28 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** sap hana platform
 - **Status:** scraped
 
-### Senior Supply Chain Architect (Supply Chain IT Product)
+### Senior Java Backend Developer (Kotlin)
 
-- **URL:** [https://careers.epam.com/en/vacancy/senior-supply-chain-architect-supply-chain-it-product-bltrizzf9u0hziot1y1_en](https://careers.epam.com/en/vacancy/senior-supply-chain-architect-supply-chain-it-product-bltrizzf9u0hziot1y1_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** enterprise architecture, apache kafka, mulesoft, sap commerce fulfilment, supply chain operations
-- **Status:** scraped
-
-### Senior Program Manager, Data Practice
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-program-manager-data-practice-bltrrdnf0f65oqe96lv_en](https://careers.epam.com/en/vacancy/senior-program-manager-data-practice-bltrrdnf0f65oqe96lv_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** program management
-- **Status:** scraped
-
-### Senior Data Analyst / Analytics Engineer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-data-analyst-analytics-engineer-blts3qa6wa7ykl6mwku_en](https://careers.epam.com/en/vacancy/senior-data-analyst-analytics-engineer-blts3qa6wa7ykl6mwku_en)
+- **URL:** [https://careers.epam.com/en/vacancy/senior-java-backend-developer-kotlin-bltraqp0hub5evrdnq9_en](https://careers.epam.com/en/vacancy/senior-java-backend-developer-kotlin-bltraqp0hub5evrdnq9_en)
 - **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** data analytics and visualization, microsoft power bi, sql, dbt, databricks for data analytics
+- **Location:** Bucharest
+- **Tags:** java, apis and integration, databases, functional programming, kotlin, postgresql, test-driven development (tdd)
+- **Status:** scraped
+
+### Senior Data Engineer
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-data-engineer-bltrucuhsgu80y3xa4c_en](https://careers.epam.com/en/vacancy/senior-data-engineer-bltrucuhsgu80y3xa4c_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** data integration, databricks, python, sql, snowflake, ci/cd, dbt
+- **Status:** scraped
+
+### AI-Native Product Consultant
+
+- **URL:** [https://careers.epam.com/en/vacancy/ai-native-product-consultant-blts9yvqdz0uubgcb5x_en](https://careers.epam.com/en/vacancy/ai-native-product-consultant-blts9yvqdz0uubgcb5x_en)
+- **Work Mode:** remote
+- **Location:** Bucharest, Iasi
+- **Tags:** product management, ai sdlc harness
 - **Status:** scraped
 
 ### SAP Logistics (SCM) Engineering Manager
@@ -744,12 +704,28 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** technology consulting, application security, cloud, network security, sdlc implementation
 - **Status:** scraped
 
+### Java Team Lead
+
+- **URL:** [https://careers.epam.com/en/vacancy/java-team-lead-bltskxtmind9am9na9g_en](https://careers.epam.com/en/vacancy/java-team-lead-bltskxtmind9am9na9g_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** java, data engineering essentials, databases, design patterns & guidelines, google cloud platform, spring boot, spring framework, github actions, google agent development kit (adk), google cloud bigquery, large language models (llm), postgresql
+- **Status:** scraped
+
 ### Lead Automation Engineer - Network Product Services
 
 - **URL:** [https://careers.epam.com/en/vacancy/lead-automation-engineer-network-product-services-bltsphgmdo2voa4oo3f_en](https://careers.epam.com/en/vacancy/lead-automation-engineer-network-product-services-bltsphgmdo2voa4oo3f_en)
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** .net, .net api development & integration, devops, kotlin, masstransit, java, spring boot
+- **Status:** scraped
+
+### Business Solution Architect
+
+- **URL:** [https://careers.epam.com/en/vacancy/business-solution-architect-bltsvsbhbmn17byix40_en](https://careers.epam.com/en/vacancy/business-solution-architect-bltsvsbhbmn17byix40_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** salesforce
 - **Status:** scraped
 
 ### Lead Software Engineer - SAP Analytics Cloud for Planning (SAC-P)
@@ -768,6 +744,14 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** sap fico
 - **Status:** scraped
 
+### Engineering Enablement Consultant (TDD)
+
+- **URL:** [https://careers.epam.com/en/vacancy/engineering-enablement-consultant-tdd-bltu71n3yebs2pv8n0x_en](https://careers.epam.com/en/vacancy/engineering-enablement-consultant-tdd-bltu71n3yebs2pv8n0x_en)
+- **Work Mode:** remote
+- **Location:** Bucharest
+- **Tags:** advanced software engineering, continuous integration, digital operational resilience act (dora), functional programming, test-driven development (tdd), front-end development, github actions, google cloud platform, java, kotlin
+- **Status:** scraped
+
 ### Lead Microsoft M365 Engineer
 
 - **URL:** [https://careers.epam.com/en/vacancy/lead-microsoft-m365-engineer-bltv4upo26prmxuk1sd_en](https://careers.epam.com/en/vacancy/lead-microsoft-m365-engineer-bltv4upo26prmxuk1sd_en)
@@ -784,20 +768,44 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Tags:** delivery management, delivery excellence, staffing, stakeholder management
 - **Status:** scraped
 
-### Azure Architect
+### Senior Java Developer
 
-- **URL:** [https://careers.epam.com/en/vacancy/azure-architect-bltvlmjb6n1kuxbhly4_en](https://careers.epam.com/en/vacancy/azure-architect-bltvlmjb6n1kuxbhly4_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** cloud engineering management, microsoft azure
+- **URL:** [https://careers.epam.com/en/vacancy/senior-java-developer-bltvjov86acsaaukonf_en](https://careers.epam.com/en/vacancy/senior-java-developer-bltvjov86acsaaukonf_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** java, amazon elastic kubernetes service (eks), amazon web services, postgresql, spring boot, apache kafka, cucumber, jakarta messaging, oracle database platform, spring cloud bus
 - **Status:** scraped
 
-### SAP Engineer
+### Senior Automation Tester in Java
 
-- **URL:** [https://careers.epam.com/en/vacancy/sap-engineer-bltvq2lgzwcc7ah7k3h_en](https://careers.epam.com/en/vacancy/sap-engineer-bltvq2lgzwcc7ah7k3h_en)
+- **URL:** [https://careers.epam.com/en/vacancy/senior-automation-tester-in-java-bltvrayxj3pqocw81lo_en](https://careers.epam.com/en/vacancy/senior-automation-tester-in-java-bltvrayxj3pqocw81lo_en)
+- **Work Mode:** remote
+- **Location:** Bucharest
+- **Tags:** automated testing in java, bdd frameworks, ci/cd, cucumber, rest api, sql
+- **Status:** scraped
+
+### Product Owner
+
+- **URL:** [https://careers.epam.com/en/vacancy/product-owner-bltvsnidrgpuqckkrod_en](https://careers.epam.com/en/vacancy/product-owner-bltvsnidrgpuqckkrod_en)
 - **Work Mode:** remote
 - **Location:** România
-- **Tags:** sap (others), sap
+- **Tags:** business analysis, apis and integration, business analysis management, insurance, product management, stakeholder management, java, javascript, rest, sql
+- **Status:** scraped
+
+### Lead SAP IBP Consultant
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-ibp-consultant-bltvy3x7jpvb3sxq3a7_en](https://careers.epam.com/en/vacancy/lead-sap-ibp-consultant-bltvy3x7jpvb3sxq3a7_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap ibp, sap erp, sap logistics (scm)
+- **Status:** scraped
+
+### Senior Automation Tester in Java
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-automation-tester-in-java-bltwfml9lrq76vh57b7_en](https://careers.epam.com/en/vacancy/senior-automation-tester-in-java-bltwfml9lrq76vh57b7_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** automated testing in java, agile, behaviour-driven testing (bdt), selenium, test management tools, web service / api test automation, apache jmeter, continuous integration, performance testing, postman, retail banking
 - **Status:** scraped
 
 ### Senior SAP DRC Consultant (e-invoicing)
@@ -806,12 +814,4 @@ _Generated: 2026-11-28T14:55:45.749Z_
 - **Work Mode:** remote
 - **Location:** România
 - **Tags:** sap fico, sap financial accounting, gaap accounting, sap business technology platform, sap controlling
-- **Status:** scraped
-
-### Senior DevOps Engineer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-devops-engineer-bltxby8kks6x2rwz2wb_en](https://careers.epam.com/en/vacancy/senior-devops-engineer-bltxby8kks6x2rwz2wb_en)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** devops, microsoft azure, pyspark, python, ci/cd, databricks
 - **Status:** scraped
