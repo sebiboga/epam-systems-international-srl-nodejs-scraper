@@ -123,6 +123,17 @@ export async function querySOLR(cif) {
     headers: { "User-Agent": "job_seeker_ro_spider" }
   });
 
+  // The API uses 404 to report "No jobs for CIF ...". That is an empty result
+  // set, not a failure — callers already handle numFound === 0 (e.g. the nightly
+  // validator simply reports "No jobs to validate"). Keep other 404s as errors.
+  if (res.status === 404) {
+    const text = await res.text();
+    if (/no jobs/i.test(text)) {
+      return { numFound: 0, docs: [] };
+    }
+    throw new Error(`API jobs query error: ${res.status} - ${text}`);
+  }
+
   if (!res.ok) {
     const text = await res.text();
     throw new Error(`API jobs query error: ${res.status} - ${text}`);
