@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, BLD IANCU DE HUNEDOARA, NR.48, ET.9 |
 | Website | [https://www.epam.com](https://www.epam.com) |
 | Careers | [https://careers.epam.com](https://careers.epam.com) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
 ## Current Job Listings (100)
 
-_Generated: 2026-12-20T16:17:35.252Z_
+_Generated: 2026-12-21T14:00:05.222Z_
 
 ### Senior/Lead SAP MM Consultant
 
@@ -432,6 +432,14 @@ _Generated: 2026-12-20T16:17:35.252Z_
 - **Tags:** sap logistics (scm)
 - **Status:** scraped
 
+### Lead SAP Sales & Service Cloud Version 2 Engineer
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-sales-service-cloud-version-2-engineer-blteu1rxmjhg8w0atr0_en](https://careers.epam.com/en/vacancy/lead-sap-sales-service-cloud-version-2-engineer-blteu1rxmjhg8w0atr0_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap crm, odata, sap btp integration with services, sap cloud integration, sap hybris cloud for customer, sap cap extensibility, sap functional consulting
+- **Status:** scraped
+
 ### Senior/Lead SAP CAP Node.JS Developer
 
 - **URL:** [https://careers.epam.com/en/vacancy/senior-lead-sap-cap-node-js-developer-bltf15487baa78c9a4f_en](https://careers.epam.com/en/vacancy/senior-lead-sap-cap-node-js-developer-bltf15487baa78c9a4f_en)
@@ -472,12 +480,28 @@ _Generated: 2026-12-20T16:17:35.252Z_
 - **Tags:** sap cap based java, java
 - **Status:** scraped
 
+### Senior SAP S/4HANA Service Consultant
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-s-4hana-service-consultant-bltgp2635gzyvn4glut_en](https://careers.epam.com/en/vacancy/senior-sap-s-4hana-service-consultant-bltgp2635gzyvn4glut_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap logistics (scm), odata, sap abap in s/4hana, sap core data services, sap fiori ux, sap-cs: service processing, sap crm
+- **Status:** scraped
+
 ### SAP S/4HANA Public Cloud Solution Architect
 
 - **URL:** [https://careers.epam.com/en/vacancy/sap-s-4hana-public-cloud-solution-architect-blthehfjhc7833ryl08_en](https://careers.epam.com/en/vacancy/sap-s-4hana-public-cloud-solution-architect-blthehfjhc7833ryl08_en)
 - **Work Mode:** remote
 - **Location:** România
 - **Tags:** solution architecture
+- **Status:** scraped
+
+### Lead SAP S/4HANA Service Consultant
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-s-4hana-service-consultant-blti4qzta51bnhvqwzm_en](https://careers.epam.com/en/vacancy/lead-sap-s-4hana-service-consultant-blti4qzta51bnhvqwzm_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap logistics (scm), odata, sap abap in s/4hana, sap core data services, sap fiori ux, sap-cs: service processing, sap crm
 - **Status:** scraped
 
 ### Senior Backend Kotlin Developer
@@ -552,6 +576,14 @@ _Generated: 2026-12-20T16:17:35.252Z_
 - **Tags:** salesforce
 - **Status:** scraped
 
+### Lead SAP S/4HANA Service Consultant
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-s-4hana-service-consultant-bltmhgbfru53wqex1mo_en](https://careers.epam.com/en/vacancy/lead-sap-s-4hana-service-consultant-bltmhgbfru53wqex1mo_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap logistics (scm), odata, sap abap in s/4hana, sap core data services, sap fiori ux, sap-cs: service processing, sap crm
+- **Status:** scraped
+
 ### Senior SAP HANA Cloud Developer
 
 - **URL:** [https://careers.epam.com/en/vacancy/senior-sap-hana-cloud-developer-bltmsbzqsxvaq62teyy_en](https://careers.epam.com/en/vacancy/senior-sap-hana-cloud-developer-bltmsbzqsxvaq62teyy_en)
@@ -608,12 +640,12 @@ _Generated: 2026-12-20T16:17:35.252Z_
 - **Tags:** project management, erp implementation
 - **Status:** scraped
 
-### Senior PMO Manager
+### Lead SAP Sales & Service Cloud V1 (C4C) Technical Engineer
 
-- **URL:** [https://careers.epam.com/en/vacancy/senior-pmo-manager-blto37vr4koi94ni5gs_en](https://careers.epam.com/en/vacancy/senior-pmo-manager-blto37vr4koi94ni5gs_en)
+- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-sales-service-cloud-v1-c4c-technical-engineer-bltp33lhdo1y6lbq3u3_en](https://careers.epam.com/en/vacancy/lead-sap-sales-service-cloud-v1-c4c-technical-engineer-bltp33lhdo1y6lbq3u3_en)
 - **Work Mode:** remote
 - **Location:** România
-- **Tags:** business consulting
+- **Tags:** sap crm, sap cloud integration, sap hybris cloud for customer, sap sales cloud & sap service cloud (hybris cloud for customer), sap service cloud, sap abap in s/4hana, sap btp integration with services, sap s/4hana side-by-side extensions on sap btp
 - **Status:** scraped
 
 ### Lead Salesforce CRMA Consultant
@@ -646,6 +678,14 @@ _Generated: 2026-12-20T16:17:35.252Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** kotlin, docker, java, kubernetes, microsoft azure, reactjs
+- **Status:** scraped
+
+### Senior SAP Sales & Service Cloud Version 1 (C4C) Technical Engineer
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-sales-service-cloud-version-1-c4c-technical-engineer-bltqduia00puyr16fro_en](https://careers.epam.com/en/vacancy/senior-sap-sales-service-cloud-version-1-c4c-technical-engineer-bltqduia00puyr16fro_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap crm, sap cloud integration, sap hybris cloud for customer, sap sales cloud & sap service cloud (hybris cloud for customer), sap service cloud, sap abap in s/4hana, sap btp integration with services, sap s/4hana side-by-side extensions on sap btp
 - **Status:** scraped
 
 ### Senior Java Backend Engineer
@@ -774,44 +814,4 @@ _Generated: 2026-12-20T16:17:35.252Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** java, amazon elastic kubernetes service (eks), amazon web services, postgresql, spring boot, apache kafka, cucumber, jakarta messaging, oracle database platform, spring cloud bus
-- **Status:** scraped
-
-### Senior Automation Tester in Java
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-automation-tester-in-java-bltvrayxj3pqocw81lo_en](https://careers.epam.com/en/vacancy/senior-automation-tester-in-java-bltvrayxj3pqocw81lo_en)
-- **Work Mode:** remote
-- **Location:** Bucharest
-- **Tags:** automated testing in java, bdd frameworks, ci/cd, cucumber, rest api, sql
-- **Status:** scraped
-
-### Product Owner
-
-- **URL:** [https://careers.epam.com/en/vacancy/product-owner-bltvsnidrgpuqckkrod_en](https://careers.epam.com/en/vacancy/product-owner-bltvsnidrgpuqckkrod_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** business analysis, apis and integration, business analysis management, insurance, product management, stakeholder management, java, javascript, rest, sql
-- **Status:** scraped
-
-### Lead SAP IBP Consultant
-
-- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-ibp-consultant-bltvy3x7jpvb3sxq3a7_en](https://careers.epam.com/en/vacancy/lead-sap-ibp-consultant-bltvy3x7jpvb3sxq3a7_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap ibp, sap erp, sap logistics (scm)
-- **Status:** scraped
-
-### Senior Automation Tester in Java
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-automation-tester-in-java-bltwfml9lrq76vh57b7_en](https://careers.epam.com/en/vacancy/senior-automation-tester-in-java-bltwfml9lrq76vh57b7_en)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** automated testing in java, agile, behaviour-driven testing (bdt), selenium, test management tools, web service / api test automation, apache jmeter, continuous integration, performance testing, postman, retail banking
-- **Status:** scraped
-
-### Senior SAP DRC Consultant (e-invoicing)
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-drc-consultant-e-invoicing-bltx39zstb61ob0nvxe_en](https://careers.epam.com/en/vacancy/senior-sap-drc-consultant-e-invoicing-bltx39zstb61ob0nvxe_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap fico, sap financial accounting, gaap accounting, sap business technology platform, sap controlling
 - **Status:** scraped
