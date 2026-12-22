@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, BLD IANCU DE HUNEDOARA, NR.48, ET.9 |
 | Website | [https://www.epam.com](https://www.epam.com) |
 | Careers | [https://careers.epam.com](https://careers.epam.com) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (100)
 
-_Generated: 2026-12-21T14:00:05.222Z_
+_Generated: 2026-12-22T13:20:57.786Z_
 
 ### Senior/Lead SAP MM Consultant
 
@@ -288,6 +288,14 @@ _Generated: 2026-12-21T14:00:05.222Z_
 - **Tags:** business analytics consulting
 - **Status:** scraped
 
+### SAP CDP & Audience Activation Specialist
+
+- **URL:** [https://careers.epam.com/en/vacancy/sap-cdp-audience-activation-specialist-blta86xldi43vyio4mv_en](https://careers.epam.com/en/vacancy/sap-cdp-audience-activation-specialist-blta86xldi43vyio4mv_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap (others), sap customer data platform, sap emarsys customer engagement, sap marketing solutions
+- **Status:** scraped
+
 ### Senior SAP CAP Node.js Developer
 
 - **URL:** [https://careers.epam.com/en/vacancy/senior-sap-cap-node-js-developer-bltap325oimhtzqb6u5_en](https://careers.epam.com/en/vacancy/senior-sap-cap-node-js-developer-bltap325oimhtzqb6u5_en)
@@ -488,6 +496,22 @@ _Generated: 2026-12-21T14:00:05.222Z_
 - **Tags:** sap logistics (scm), odata, sap abap in s/4hana, sap core data services, sap fiori ux, sap-cs: service processing, sap crm
 - **Status:** scraped
 
+### Senior SAP CRM Support Specialist
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-crm-support-specialist-bltgtojgb70ts5y3rtj_en](https://careers.epam.com/en/vacancy/senior-sap-crm-support-specialist-bltgtojgb70ts5y3rtj_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap crm, abap, sap abap in s/4hana, sap s/4hana cloud public edition
+- **Status:** scraped
+
+### Lead SAP CRM Support Specialist
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-crm-support-specialist-bltgu5p3ef17kwe85os_en](https://careers.epam.com/en/vacancy/lead-sap-crm-support-specialist-bltgu5p3ef17kwe85os_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap crm, abap, sap abap in s/4hana, sap s/4hana cloud public edition
+- **Status:** scraped
+
 ### SAP S/4HANA Public Cloud Solution Architect
 
 - **URL:** [https://careers.epam.com/en/vacancy/sap-s-4hana-public-cloud-solution-architect-blthehfjhc7833ryl08_en](https://careers.epam.com/en/vacancy/sap-s-4hana-public-cloud-solution-architect-blthehfjhc7833ryl08_en)
@@ -574,6 +598,14 @@ _Generated: 2026-12-21T14:00:05.222Z_
 - **Work Mode:** remote
 - **Location:** România
 - **Tags:** salesforce
+- **Status:** scraped
+
+### Lead SAP F&R Consultant
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-f-r-consultant-bltm4lzr7md297zavjb_en](https://careers.epam.com/en/vacancy/lead-sap-f-r-consultant-bltm4lzr7md297zavjb_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap logistics (scm), sap retail, sap-scm: forecasting and replenishment, sap retail purchasing, sap retail sales, sap-is: retail solutions
 - **Status:** scraped
 
 ### Lead SAP S/4HANA Service Consultant
@@ -768,50 +800,18 @@ _Generated: 2026-12-21T14:00:05.222Z_
 - **Tags:** salesforce
 - **Status:** scraped
 
+### Senior SAP F&R Consultant
+
+- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-f-r-consultant-bltt31uk4yyb52u4sbf_en](https://careers.epam.com/en/vacancy/senior-sap-f-r-consultant-bltt31uk4yyb52u4sbf_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap logistics (scm), sap retail, sap-scm: forecasting and replenishment, sap retail purchasing, sap retail sales, sap-is: retail solutions
+- **Status:** scraped
+
 ### Lead Software Engineer - SAP Analytics Cloud for Planning (SAC-P)
 
 - **URL:** [https://careers.epam.com/en/vacancy/lead-software-engineer-sap-analytics-cloud-for-planning-sac-p-bltt9918njvigh5vxp4_en](https://careers.epam.com/en/vacancy/lead-software-engineer-sap-analytics-cloud-for-planning-sac-p-bltt9918njvigh5vxp4_en)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** sap analytics cloud
-- **Status:** scraped
-
-### SAP R2R Architect
-
-- **URL:** [https://careers.epam.com/en/vacancy/sap-r2r-architect-blttchu6xlmvveaidf7_en](https://careers.epam.com/en/vacancy/sap-r2r-architect-blttchu6xlmvveaidf7_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap fico
-- **Status:** scraped
-
-### Engineering Enablement Consultant (TDD)
-
-- **URL:** [https://careers.epam.com/en/vacancy/engineering-enablement-consultant-tdd-bltu71n3yebs2pv8n0x_en](https://careers.epam.com/en/vacancy/engineering-enablement-consultant-tdd-bltu71n3yebs2pv8n0x_en)
-- **Work Mode:** remote
-- **Location:** Bucharest
-- **Tags:** advanced software engineering, continuous integration, digital operational resilience act (dora), functional programming, test-driven development (tdd), front-end development, github actions, google cloud platform, java, kotlin
-- **Status:** scraped
-
-### Lead Microsoft M365 Engineer
-
-- **URL:** [https://careers.epam.com/en/vacancy/lead-microsoft-m365-engineer-bltv4upo26prmxuk1sd_en](https://careers.epam.com/en/vacancy/lead-microsoft-m365-engineer-bltv4upo26prmxuk1sd_en)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** microsoft 365 engineering, javascript, microsoft 365, microsoft azure, powershell
-- **Status:** scraped
-
-### Project Manager/Delivery Manager
-
-- **URL:** [https://careers.epam.com/en/vacancy/project-manager-delivery-manager-bltvdyw687awiumhh3q_en](https://careers.epam.com/en/vacancy/project-manager-delivery-manager-bltvdyw687awiumhh3q_en)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** delivery management, delivery excellence, staffing, stakeholder management
-- **Status:** scraped
-
-### Senior Java Developer
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-java-developer-bltvjov86acsaaukonf_en](https://careers.epam.com/en/vacancy/senior-java-developer-bltvjov86acsaaukonf_en)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** java, amazon elastic kubernetes service (eks), amazon web services, postgresql, spring boot, apache kafka, cucumber, jakarta messaging, oracle database platform, spring cloud bus
 - **Status:** scraped
