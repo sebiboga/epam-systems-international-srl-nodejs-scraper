@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, BLD IANCU DE HUNEDOARA, NR.48, ET.9 |
 | Website | [https://www.epam.com](https://www.epam.com) |
 | Careers | [https://careers.epam.com](https://careers.epam.com) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (100)
 
-_Generated: 2026-12-22T13:20:57.786Z_
+_Generated: 2026-12-23T12:59:04.559Z_
 
 ### Senior/Lead SAP MM Consultant
 
@@ -326,22 +326,6 @@ _Generated: 2026-12-22T13:20:57.786Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** delivery management, salesforce
-- **Status:** scraped
-
-### Senior Talent Acquisition Specialist
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-talent-acquisition-specialist-bltbr7y5eyk5gngd058_en](https://careers.epam.com/en/vacancy/senior-talent-acquisition-specialist-bltbr7y5eyk5gngd058_en)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** talent acquisition
-- **Status:** scraped
-
-### Lead SAP Consultant
-
-- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-consultant-bltbrlm25u8kk3i4o13_en](https://careers.epam.com/en/vacancy/lead-sap-consultant-bltbrlm25u8kk3i4o13_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap plm, production planning, sap cloud platform, sap sales and distribution, sap aatp, manufacturing execution systems, sap materials management
 - **Status:** scraped
 
 ### Business Solution Architect
@@ -688,14 +672,6 @@ _Generated: 2026-12-22T13:20:57.786Z_
 - **Tags:** salesforce, soql, salesforce analytics cloud, salesforce tableau
 - **Status:** scraped
 
-### Senior SAP Consultant
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-consultant-bltp73uhf6hzzk1ghw2_en](https://careers.epam.com/en/vacancy/senior-sap-consultant-bltp73uhf6hzzk1ghw2_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap plm, production planning, sap cloud platform, sap sales and distribution, sap aatp, manufacturing execution systems, sap materials management
-- **Status:** scraped
-
 ### Regional AI Run Lead
 
 - **URL:** [https://careers.epam.com/en/vacancy/regional-ai-run-lead-bltpdjnjqfvbhtjuv6m_en](https://careers.epam.com/en/vacancy/regional-ai-run-lead-bltpdjnjqfvbhtjuv6m_en)
@@ -814,4 +790,28 @@ _Generated: 2026-12-22T13:20:57.786Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** sap analytics cloud
+- **Status:** scraped
+
+### Lead SAP CDP & Audience Activation Specialist
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-cdp-audience-activation-specialist-blttavfn0w6f08hnbtu_en](https://careers.epam.com/en/vacancy/lead-sap-cdp-audience-activation-specialist-blttavfn0w6f08hnbtu_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap (others), sap customer data platform, sap emarsys customer engagement, sap marketing solutions
+- **Status:** scraped
+
+### SAP R2R Architect
+
+- **URL:** [https://careers.epam.com/en/vacancy/sap-r2r-architect-blttchu6xlmvveaidf7_en](https://careers.epam.com/en/vacancy/sap-r2r-architect-blttchu6xlmvveaidf7_en)
+- **Work Mode:** remote
+- **Location:** România
+- **Tags:** sap fico
+- **Status:** scraped
+
+### Engineering Enablement Consultant (TDD)
+
+- **URL:** [https://careers.epam.com/en/vacancy/engineering-enablement-consultant-tdd-bltu71n3yebs2pv8n0x_en](https://careers.epam.com/en/vacancy/engineering-enablement-consultant-tdd-bltu71n3yebs2pv8n0x_en)
+- **Work Mode:** remote
+- **Location:** Bucharest
+- **Tags:** advanced software engineering, continuous integration, digital operational resilience act (dora), functional programming, test-driven development (tdd), front-end development, github actions, google cloud platform, java, kotlin
 - **Status:** scraped
