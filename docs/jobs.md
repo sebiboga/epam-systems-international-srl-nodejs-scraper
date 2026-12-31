@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, BLD IANCU DE HUNEDOARA, NR.48, ET.9 |
 | Website | [https://www.epam.com](https://www.epam.com) |
 | Careers | [https://careers.epam.com](https://careers.epam.com) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (100)
 
-_Generated: 2026-12-30T13:31:58.106Z_
+_Generated: 2026-12-31T13:47:24.757Z_
 
 ### Senior/Lead SAP MM Consultant
 
@@ -480,22 +480,6 @@ _Generated: 2026-12-30T13:31:58.106Z_
 - **Tags:** sap logistics (scm), odata, sap abap in s/4hana, sap core data services, sap fiori ux, sap-cs: service processing, sap crm
 - **Status:** scraped
 
-### Senior SAP CRM Support Specialist
-
-- **URL:** [https://careers.epam.com/en/vacancy/senior-sap-crm-support-specialist-bltgtojgb70ts5y3rtj_en](https://careers.epam.com/en/vacancy/senior-sap-crm-support-specialist-bltgtojgb70ts5y3rtj_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap crm, abap, sap abap in s/4hana, sap s/4hana cloud public edition
-- **Status:** scraped
-
-### Lead SAP CRM Support Specialist
-
-- **URL:** [https://careers.epam.com/en/vacancy/lead-sap-crm-support-specialist-bltgu5p3ef17kwe85os_en](https://careers.epam.com/en/vacancy/lead-sap-crm-support-specialist-bltgu5p3ef17kwe85os_en)
-- **Work Mode:** remote
-- **Location:** România
-- **Tags:** sap crm, abap, sap abap in s/4hana, sap s/4hana cloud public edition
-- **Status:** scraped
-
 ### SAP S/4HANA Public Cloud Solution Architect
 
 - **URL:** [https://careers.epam.com/en/vacancy/sap-s-4hana-public-cloud-solution-architect-blthehfjhc7833ryl08_en](https://careers.epam.com/en/vacancy/sap-s-4hana-public-cloud-solution-architect-blthehfjhc7833ryl08_en)
@@ -814,4 +798,20 @@ _Generated: 2026-12-30T13:31:58.106Z_
 - **Work Mode:** remote
 - **Location:** Bucharest
 - **Tags:** advanced software engineering, continuous integration, digital operational resilience act (dora), functional programming, test-driven development (tdd), front-end development, github actions, google cloud platform, java, kotlin
+- **Status:** scraped
+
+### Lead Microsoft M365 Engineer
+
+- **URL:** [https://careers.epam.com/en/vacancy/lead-microsoft-m365-engineer-bltv4upo26prmxuk1sd_en](https://careers.epam.com/en/vacancy/lead-microsoft-m365-engineer-bltv4upo26prmxuk1sd_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** microsoft 365 engineering, javascript, microsoft 365, microsoft azure, powershell
+- **Status:** scraped
+
+### Project Manager/Delivery Manager
+
+- **URL:** [https://careers.epam.com/en/vacancy/project-manager-delivery-manager-bltvdyw687awiumhh3q_en](https://careers.epam.com/en/vacancy/project-manager-delivery-manager-bltvdyw687awiumhh3q_en)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** delivery management, delivery excellence, staffing, stakeholder management
 - **Status:** scraped
